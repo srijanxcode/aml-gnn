@@ -1,7 +1,7 @@
 # AML Transaction Detection with Graph Neural Networks
 
 Detecting illicit Bitcoin transactions using GraphSAGE on the Elliptic dataset.  
-**Live demo:** *(add your HuggingFace Spaces URL here)*
+
 
 ---
 
